@@ -231,3 +231,23 @@ CivicFix AI aims to:
 CivicFix AI is developed as a technology-driven initiative to address real-world urban civic challenges and contribute towards smarter, more responsive cities.
 
 **Building better cities, one complaint at a time.**
+
+
+
+## 📸 Application Screenshots
+
+### Login Page
+![Login](screenshots/login.jpg)
+
+### Complaint Registration
+![Complaint Form](screenshots/complaint-form.jpg)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.jpg)
+
+### Complaint Heatmap
+![Complaint Map](screenshots/complaint-map.jpg)
+
+### Monthly Analytics
+![Analytics](screenshots/analytics.jpg)
+
